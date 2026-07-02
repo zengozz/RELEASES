@@ -71,6 +71,16 @@
   .rail div span { display: block; font-family: 'Anton', sans-serif; font-size: 28px; letter-spacing: 0.02em; text-transform: none; color: var(--ink); margin-top: 8px; }
   .rail div span.g { color: var(--green); }
 
+  /* INTRO — Der Künstler */
+  .intro { padding: 120px 0; border-bottom: 1px solid var(--line); }
+  .intro-eye { font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--green); margin-bottom: 44px; }
+  .intro-quote { font-family: 'Anton', sans-serif; font-size: clamp(30px, 4.5vw, 60px); line-height: 1.1; letter-spacing: 0.01em; color: var(--ink); max-width: 24ch; }
+  .intro-quote .g { color: var(--green); }
+  .intro-by { margin-top: 26px; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ink-low); }
+  .intro-body { margin-top: 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .intro-body p { font-size: 17px; color: var(--ink-dim); line-height: 1.75; }
+  .intro-body p strong { color: var(--ink); font-weight: 500; }
+
   /* STATEMENT */
   .statement { padding: 130px 0; border-bottom: 1px solid var(--line); }
   .statement p { font-family: 'Anton', sans-serif; font-size: clamp(34px, 5.5vw, 78px); line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; max-width: 16ch; }
@@ -132,6 +142,7 @@
     .split-img { min-height: 58vh; }
     .split-img::after { background: linear-gradient(180deg, transparent 62%, var(--bg) 100%); }
     .split-txt { padding: 60px 24px; }
+    .intro-body { grid-template-columns: 1fr; gap: 24px; }
     .aud-grid { grid-template-columns: 1fr; }
     .foot { padding: 26px 24px; }
     .foot a { margin-left: 0; margin-right: 22px; }
@@ -156,6 +167,18 @@
   <div>Reichweite<span class="g">100K</span></div>
   <div>Katalog<span>5,2M</span></div>
 </div>
+
+<section class="intro">
+  <div class="wrap">
+    <div class="intro-eye rise">Der Künstler</div>
+    <div class="intro-quote rise">„Berlin ist mein <span class="g">Dschungel</span>."</div>
+    <div class="intro-by rise">— Zengo Zoo</div>
+    <div class="intro-body rise">
+      <p><strong>Lanzengo Toko</strong>, Jahrgang '96, geboren und aufgewachsen in Berlin. Als <strong>Zengo Zoo</strong> macht er Musik, die zwei Temperaturen gleichzeitig hält: cozy und hart, verletzlich und kontrolliert. Deutschsprachig, mit französischen Spuren — Slow Burner für die Nacht, Energy für den Block.</p>
+      <p>Was als Geheimtipp begann, hören heute 100.000 Menschen im Monat. Und die Schublade ist voll: rund <strong>50 unveröffentlichte Songs</strong> warten auf ihren Moment.</p>
+    </div>
+  </div>
+</section>
 
 <section class="statement">
   <div class="wrap rise">
@@ -199,7 +222,7 @@
   <div class="wrap">
     <div class="cta-eye rise">Zusammenarbeit</div>
     <h2 class="rise">Längst <span class="g">überfällig</span></h2>
-    <p class="rise">Für die nächste Phase öffne ich die Welt von Zengo Zoo für ausgewählte Partner — Marken, die Kultur nicht nur sponsern, sondern verstehen wollen.</p>
+    <p class="rise">Für die nächste Phase öffne ich die Welt von Zengo Zoo — für ausgewählte Partner, die Kultur nicht nur sponsern, sondern verstehen wollen.</p>
     <a class="cta-mail rise" href="mailto:zengo.zoomusic@gmx.de">zengo.zoomusic@gmx.de</a>
   </div>
 </section>
